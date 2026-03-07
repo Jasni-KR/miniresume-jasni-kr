@@ -39,7 +39,7 @@ http://127.0.0.1:8000/docs
 
 
 **API Endpoints**
- 1. Health Check
+### 1. Health Check
     GET /health
 
     Response:
