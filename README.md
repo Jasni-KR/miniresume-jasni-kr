@@ -1,6 +1,7 @@
 **Mini Resume Collector Application**
 
-A simple REST API built using FastAPI to collect and manage candidate resumes in memory. Allows uploading resumes, storing candidate details, filtering candidates by skill, experience, and graduation year, fetching by ID, and deleting candidates.
+A simple REST API built using FastAPI to collect and manage candidate resumes.
+The application allows users to upload resumes, store candidate details in a SQLite database, filter candidates by skill, experience, and graduation year, retrieve candidates by ID, and delete candidates.
 
 **Python Version**
 Python 3.12
@@ -29,6 +30,14 @@ http://127.0.0.1:8000
 http://127.0.0.1:8000/docs
 
 ---
+
+**Database and File Storage**
+1. Candidate data is stored in a SQLite database (resume.db).
+2. Uploaded resumes are stored in the resumes/ folder.
+3. These files are automatically created when the application runs.
+4. They are ignored in .gitignore and therefore not uploaded to GitHub.
+
+
 **API Endpoints**
  1. Health Check
     GET /health
@@ -110,7 +119,7 @@ Example Response:
   "graduation_year": 2024,
   "years_of_experience": 2,
   "skill_set": "Python, Java, HTML, CSS",
-  "resume": "JASNI_K_R_RESUME.pdf"
+  "resume": "resumes/JASNI_K_R_RESUME.pdf"
 }
 
 
